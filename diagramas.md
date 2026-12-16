@@ -1,6 +1,6 @@
-# Diagramas (código Mermaid)
+# Diagramas 
 
-Pega cada bloque en https://mermaid.live o en draw.io (Organizar > Insertar > Avanzado > Mermaid), y exporta como PNG a esta carpeta.
+
 
 ## 1. Casos de uso
 ```mermaid
